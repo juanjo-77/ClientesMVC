@@ -1,0 +1,31 @@
+{
+  "AWSTemplateFormatVersion": "2010-09-09",
+  "Transform": "AWS::Serverless-2016-10-31",
+  "Description": "ClientesMVC en AWS Lambda",
+  "Resources": {
+    "ClientesMVCFunction": {
+      "Type": "AWS::Serverless::Function",
+      "Properties": {
+        "Handler": "ClientesMVC",
+        "Runtime": "dotnet8",
+        "CodeUri": "",
+        "MemorySize": 512,
+        "Timeout": 30,
+        "Policies": [
+          "AWSLambdaBasicExecutionRole"
+        ],
+        "FunctionUrlConfig": {
+          "AuthType": "NONE"
+        }
+      }
+    }
+  },
+  "Outputs": {
+    "ClientesMVCUrl": {
+      "Description": "URL pública de la función",
+      "Value": {
+        "Fn::GetAtt": ["ClientesMVCFunction", "FunctionUrl"]
+      }
+    }
+  }
+}

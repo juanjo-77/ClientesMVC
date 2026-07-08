@@ -1,0 +1,14 @@
+{
+  "Information": [
+    "Este archivo trae los valores por defecto para el CLI dotnet-lambda y el AWS Toolkit."
+  ],
+  "profile": "default",
+  "region": "us-east-1",
+  "configuration": "Release",
+  "framework": "net8.0",
+  "s3-prefix": "ClientesMVC/",
+  "template": "serverless.template",
+  "template-parameters": "",
+  "s3-bucket": "REEMPLAZA-CON-TU-BUCKET",
+  "stack-name": "ClientesMVCStack"
+}
